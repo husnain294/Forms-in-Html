@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+ <html>
+      <head>
+    <link rel>Headings</title>
+  </head>
+  <body>
+    <H1>personal details form </H1>
+    <form>
+      <Label>Name</Label><br>
+      <input type="Text"><br><br>
+      <Label>Email Id</Label><br>
+      <input type="Text"><br><br>
+      <Label>Contact Number(This will be hidden)</Label><br>
+      <input type="password"><br><br> 
+      <Label>Gender</Label><br>
+      <input type="radio"name="Gender"value="Female">Female<br>
+      <input type="radio"name="Gender"value="Male">Male<br> 
+       <Label>Favourite city</br><br>
+         <input type="checkbox">New Delhi<br> 
+         <input type="checkbox">Mumbai<br>
+
+         <select name="subject">
+           <option value="English">English<option><br>
+             <option value="Math">Math<option><br>
+               <option value="Science">Science<option><br>
+               <select>
+
+                 <input type="submit">
+                 </form>
+                   </body>
+                     </html>
